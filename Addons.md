@@ -12,7 +12,7 @@ dependencies {
 }
 ```
 
-## The example class extending IAddon
+## Example
 ```java
 public class MobAddon extends IAddon {
 
